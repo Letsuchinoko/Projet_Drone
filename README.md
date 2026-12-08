@@ -60,7 +60,7 @@ Conception et soudure d’une **carte sur KiCad** embarquant plusieurs capteurs 
 - Microcontrôleur STM32F303K8T6 (Nucleo-32)
 - GPS PMOD
 - Capteur de son (DFRobot V2.2)
-- Module Bluetooth (ref à confirmer)
+- Module Bluetooth HC-05
 - Transmission Bluetooth vers l’app Android
 
 ---
